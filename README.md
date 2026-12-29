@@ -61,4 +61,4 @@ Networking fundamentals, Cisco networking and practical troubleshooting, alongsi
 
 - Portfolio: [bolgsven.github.io/Carlos-Portfolio](https://bolgsven.github.io/Carlos-Portfolio/)
 - LinkedIn: [linkedin.com/in/carlos-irias](https://www.linkedin.com/in/carlos-irias/)
-- Email: [irroac@yahoo.co.uk](mailto:irroac@yahoo.co.uk)
+- Email: [bolgsvenia.global@bolgsvenia.com](mailto:bolgsvenia.global@bolgsvenia.com)
