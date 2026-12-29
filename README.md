@@ -1,14 +1,14 @@
 <div align="center">
 
-# Hi, I'm Carlos Irias Romero
+# Carlos A Irias Romero
 
-### Web Development · Digital Projects · EN–ES Services
+### IT and Technical Support, Web Development and Translation
 
-Bilingual English-Spanish professional based in the UK, founder of **Bolgsvenia Global**, building practical, user-focused digital solutions.
+Multilingual professional based in the UK, founder of **Bolgsvenia Global**, building practical digital solutions.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-ffb6c1?style=for-the-badge&logo=google-chrome&logoColor=black)](https://bolgsven.github.io/Carlos-Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos%20Irias-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-irias/)
-[![Email](https://img.shields.io/badge/Email-irroac%40yahoo.co.uk-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:irroac@yahoo.co.uk)
+[![Portfolio](https://img.shields.io/badge/CV%20and%20portfolio-Visit-3a28f0?style=for-the-badge)](https://bolgsven.github.io/Carlos-Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos%20Irias-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/carlos-irias/)
+[![Email](https://img.shields.io/badge/Email-Bolgsvenia%20Global-14123a?style=for-the-badge)](mailto:bolgsvenia.global@bolgsvenia.com)
 
 </div>
 
@@ -16,49 +16,47 @@ Bilingual English-Spanish professional based in the UK, founder of **Bolgsvenia 
 
 ## About me
 
-- Founder of **Bolgsvenia Global**
-- Building responsive, accessible and user-focused websites
-- Background in customer support, digital projects and translation
-- Bilingual in **English and Spanish**
-- Currently developing **Pantry Meal Planner** and expanding my networking skills
-
-## Current focus
-
-Currently focused on **web development, practical digital tools, networking, and bilingual customer-facing technology roles**.
+- Founder of **Bolgsvenia Global**, offering translation, web design and remote IT support
+- Studying **BSc (Honours) Computing and IT** with The Open University, with a Distinction in Technologies in Practice
+- Background in customer service, AI data quality and multilingual client work
+- Looking for junior IT support, service desk and technical support roles
 
 ## Featured projects
 
-- **[Carlos Portfolio](https://bolgsven.github.io/Carlos-Portfolio/)** - personal portfolio showcasing selected digital work and professional experience  
-- **[Bolgsvenia Global](https://bolgsveniaglobal.co.uk/)** - translation and digital services website  
-- **[Robert Taylor](https://bolgsven.github.io/robertaylor/)** - professional website for an independent translator  
-- **[Jellivale Grounds & Gardens](https://bolgsven.github.io/jellivale-grounds/)** - responsive website for a gardening and landscaping business  
-- **[Pantry Meal Planner](https://pantry-meal-planner-flame.vercel.app/)** - inventory-based meal planning web app  
+- **[CV and portfolio](https://bolgsven.github.io/Carlos-Portfolio/):** my work experience, projects and studies, with an interactive career route and a network troubleshooting game
+- **[Bolgsvenia Global](https://bolgsveniaglobal.co.uk/):** my business website in English, Spanish and Catalan
+- **[Catrachos Barcelona Radio](https://catrachosbarcelonaradio.com/):** community radio website with a live player, in Spanish and Catalan
+- **[George's Bloom & Broom](https://bolgsven.github.io/georges-bloom-and-broom/):** garden-services website developed in collaboration with George
+- **[Zyvraxo](https://zyvraxo.com/):** multilingual website for a gaming creator
+- **[Robert Taylor](https://bolgsven.github.io/robertaylor/):** website for an independent translator, built in 2020 and redesigned in 2026
 
 ## Technologies and skills
 
 <p>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Responsive%20Design-222222?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Accessibility-2E8B57?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="Responsive design" src="https://img.shields.io/badge/Responsive%20Design-222222?style=for-the-badge" />
+  <img alt="Accessibility" src="https://img.shields.io/badge/Accessibility-2E8B57?style=for-the-badge" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ## Currently learning
 
-Networking fundamentals, Cisco networking and practical troubleshooting, alongside continued web development.
+Cisco networking (CCNA) and cyber security with The Open University, alongside Python and web development.
 
 ## Languages
 
-- English — bilingual proficiency  
-- Spanish — native / bilingual proficiency  
+- Spanish and Catalan: native
+- English: bilingual
+- French: professional working level
+- Dutch and German: elementary
 
 ## Contact
 
-- Portfolio: [bolgsven.github.io/Carlos-Portfolio](https://bolgsven.github.io/Carlos-Portfolio/)
+- Contact form: [bolgsveniaglobal.co.uk](https://bolgsveniaglobal.co.uk/#contact)
 - LinkedIn: [linkedin.com/in/carlos-irias](https://www.linkedin.com/in/carlos-irias/)
 - Email: [bolgsvenia.global@bolgsvenia.com](mailto:bolgsvenia.global@bolgsvenia.com)
