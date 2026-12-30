@@ -2,9 +2,9 @@
 
 # Carlos A Irias Romero
 
-### IT and Technical Support, Web Development and Translation
+### Customer Service, IT Support, Web Development and Translation
 
-Multilingual professional based in the UK, founder of **Bolgsvenia Global**, building practical digital solutions.
+Multilingual professional based in the UK and founder of **Bolgsvenia Global**. I enjoy connecting with people as much as solving technical problems.
 
 [![Portfolio](https://img.shields.io/badge/CV%20and%20portfolio-Visit-3a28f0?style=for-the-badge)](https://carlosirias.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos%20Irias-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/carlos-irias/)
