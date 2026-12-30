@@ -6,7 +6,7 @@
 
 Multilingual professional based in the UK, founder of **Bolgsvenia Global**, building practical digital solutions.
 
-[![Portfolio](https://img.shields.io/badge/CV%20and%20portfolio-Visit-3a28f0?style=for-the-badge)](https://bolgsven.github.io/Carlos-Portfolio/)
+[![Portfolio](https://img.shields.io/badge/CV%20and%20portfolio-Visit-3a28f0?style=for-the-badge)](https://carlosirias.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos%20Irias-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/carlos-irias/)
 [![Email](https://img.shields.io/badge/Email-Bolgsvenia%20Global-14123a?style=for-the-badge)](mailto:bolgsvenia.global@bolgsvenia.com)
 
@@ -23,7 +23,7 @@ Multilingual professional based in the UK, founder of **Bolgsvenia Global**, bui
 
 ## Featured projects
 
-- **[CV and portfolio](https://bolgsven.github.io/Carlos-Portfolio/):** my work experience, projects and studies, with an interactive career route and a network troubleshooting game
+- **[CV and portfolio](https://carlosirias.com/):** my work experience, projects and studies, with an interactive career route and a network troubleshooting game
 - **[Bolgsvenia Global](https://bolgsveniaglobal.co.uk/):** my business website in English, Spanish and Catalan
 - **[Catrachos Barcelona Radio](https://catrachosbarcelonaradio.com/):** community radio website with a live player, in Spanish and Catalan
 - **[George's Bloom & Broom](https://bolgsven.github.io/georges-bloom-and-broom/):** garden-services website developed in collaboration with George
